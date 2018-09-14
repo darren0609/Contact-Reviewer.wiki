@@ -1,4 +1,4 @@
-#Welcome to the msgraph-go-contacts wiki!
+# Welcome to the msgraph-go-contacts wiki!
 
 ## Intended for learning how to use the Microsoft Graph API to pull Contacts. 
 
